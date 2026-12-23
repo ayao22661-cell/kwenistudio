@@ -3,6 +3,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/jeux/buzzking",
+      "destination": "/jeux/starlife",
+      "permanent": true
+    },
+    {
+      "source": "/BUZZKING.jpg",
+      "destination": "/STARLIFE.jpg",
+      "permanent": true
+    },
+    {
       "source": "/projets",
       "destination": "/jeux",
       "permanent": true
